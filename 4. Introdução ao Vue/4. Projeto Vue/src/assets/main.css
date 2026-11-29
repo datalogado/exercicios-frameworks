@@ -1,0 +1,141 @@
+:root {
+    --azul: #1577a7;
+    --azul-claro: #5bb3e0;
+    --escuro: #22203a;
+}
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    color: #fff;
+}
+
+header,
+main,
+footer {
+    padding: 80px max(24px, calc((100% - 682px) / 2));
+}
+
+header {
+    background: linear-gradient(180deg, var(--escuro), #2a2a4d);
+    padding-bottom: 40px;
+}
+
+main {
+    background: #2a2a4d;
+    padding-top: 0;
+    padding-bottom: 85px;
+}
+
+footer {
+    background: var(--azul);
+    padding-top: 85px;
+    padding-bottom: 80px;
+}
+
+/* Cabeçalho */
+img {
+    display: block;
+    border-radius: 50%;
+    border: 1px solid var(--azul);
+    padding: 5px;
+    /* afasta a borda da foto */
+}
+
+h1 {
+    font-family: "Roboto", sans-serif;
+    font-size: 2.8rem;
+    margin: 50px 0 40px;
+}
+
+header p {
+    color: var(--azul-claro);
+    font-weight: 600;
+}
+
+main p {
+    color: #b9b9cc;
+    line-height: 1.95;
+    text-align: justify;
+    margin-bottom: 40px;
+}
+
+p a {
+    color: #fff;
+}
+
+/* Botão: link que é filho direto do main */
+main>a {
+    display: inline-block;
+    padding: 18px 28px;
+    border-radius: 30px;
+    background: var(--azul);
+    color: #fff;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+/* Redes sociais */
+ul {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+    padding: 0;
+}
+
+footer a {
+    display: block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--azul-claro);
+    position: relative;
+}
+
+/* Ícones: o ícone certo é escolhido pelo href do link */
+footer a::before {
+    content: "";
+    position: absolute;
+    inset: 13px;
+    background: #fff;
+    mask: var(--icone) center / contain no-repeat;
+}
+
+a[href*="facebook"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/facebook.svg);
+}
+
+a[href*="x.com"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/twitter-x.svg);
+}
+
+a[href*="instagram"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/instagram.svg);
+}
+
+a[href*="linkedin"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/linkedin.svg);
+}
+
+a[href*="github"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/github.svg);
+}
+
+a[href*="wa.me"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/chat-square.svg);
+}
+
+a[href^="mailto"] {
+    --icone: url(https://cdn.jsdelivr.net/npm/bootstrap-icons/icons/envelope-fill.svg);
+}
+
+@media (max-width: 600px) {
+    ul {
+        flex-wrap: wrap;
+    }
+}

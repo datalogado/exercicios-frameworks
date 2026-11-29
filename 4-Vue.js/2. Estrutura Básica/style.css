@@ -1,0 +1,9 @@
+img {
+    height: 250px;
+    width: 420px;
+}
+
+li:hover {
+    background-color: lightgreen;
+    cursor: pointer;
+}
